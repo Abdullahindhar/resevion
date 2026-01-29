@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let array=["Abdul kareem","Abdullah","Abdul wahab", "Abdul samad", "Noor M"]
+        document.write(array)
+        document.write("<br>" + "<br>" + array[2])
+        array.push("Khan")
+        document.write("<br>" + "<br>" + array)
+        array.pop()
+        document.write("<br>" + "<br>" + array)
+        array.unshift("Khan")
+        document.write("<br>" + "<br>" + array)
+        array.shift()
+        document.write("<br>" + "<br>" + array)
+        document.write("<br>" + "<br>" + array.length)
+        let index = array.indexOf("Abdullah")
+        document.write("<br>" + "<br>" + index)
+        let exists = array.includes("Noor M")
+        document.write("<br>" + "<br>" + exists)
+        let slicedArray = array.slice(0, 2)
+        document.write("<br>" + "<br>" + slicedArray)
+        array.splice(1, 1)
+        document.write("<br>" + "<br>" + array)
+        let joinedArray = array.join(" - ")
+        document.write("<br>" + "<br>" + joinedArray)
+        array.reverse()
+        document.write("<br>" + "<br>" + array)
+        array.sort()
+        document.write("<br>" + "<br>" + array)
+        
+    </script>
+
+</body>
+</html>
